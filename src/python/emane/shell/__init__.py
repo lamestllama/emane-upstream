@@ -1,5 +1,5 @@
 #
-# Copyright (c) 2013,2017 - Adjacent Link LLC, Bridgewater, New Jersey
+# Copyright (c) 2013,2017,2026 - Adjacent Link LLC, Bridgewater, New Jersey
 # All rights reserved.
 #
 # Redistribution and use in source and binary forms, with or without
@@ -33,5 +33,6 @@
 from .controlportexception import ControlPortException
 from .controlportclient import ControlPortClient
 from .manifestexception import ManifestException
+from .utils import read_schema_from_resource
 from .manifest import Manifest
 from .emaneshell import EMANEShell

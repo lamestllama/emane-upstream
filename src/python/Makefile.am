@@ -16,6 +16,7 @@ EXTRA_DIST= \
  emane/shell/__init__.py \
  emane/shell/controlportexception.py \
  emane/shell/emaneshell.py \
+ emane/shell/utils.py \
  emane/__init__.py \
  emane/events/fadingselectionevent.py \
  emane/events/antennaprofileevent.py \
