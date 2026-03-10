@@ -32,7 +32,7 @@
 
 from lxml import etree
 from . import ManifestException
-from .utils import read_schema_from_resource
+from emane.utils.schemaresourcereader import read_schema_from_resource
 
 
 def toBool(value):
@@ -54,7 +54,7 @@ class Manifest:
 
         schema = read_schema_from_resource('emane.shell', 'schema/manifest.xsd')
 
-        if not schema(root):
+        if not schema or not schema(root):
             message = ""
             for entry in schema.error_log:
                 message += "%d: %s" % (entry.line,entry.message)

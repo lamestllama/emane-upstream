@@ -33,7 +33,7 @@
 import sys
 import re
 import collections
-from emane.shell import read_schema_from_resource
+from emane.utils.schemaresourcereader import read_schema_from_resource
 
 from lxml import etree
 
@@ -105,7 +105,7 @@ class TDMASchedule(object):
 
         schema = read_schema_from_resource('emane.events', 'schema/tdmaschedule.xsd')
 
-        if not schema(root):
+        if not schema or not schema(root):
             message = []
             for entry in schema.error_log:
                 message.append("%d: %s" % (entry.line,entry.message))

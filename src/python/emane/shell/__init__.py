@@ -33,6 +33,5 @@
 from .controlportexception import ControlPortException
 from .controlportclient import ControlPortClient
 from .manifestexception import ManifestException
-from .utils import read_schema_from_resource
 from .manifest import Manifest
 from .emaneshell import EMANEShell
